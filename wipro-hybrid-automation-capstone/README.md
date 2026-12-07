@@ -166,4 +166,3 @@ All settings live in `src/test/resources/config.properties` and can be overridde
 ## 12. Author
 
 **Akilesh Prasad I K** – Final-year B.E. Computer Science and Engineering, Rajalakshmi Engineering College, Chennai
-GitHub: `<your-github-username>`
